@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<title>Skhumbuzo Techs — Event Registration</title>
+<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Skhumbuzo Techs — Register for our flagship tech event. Fast, modern site built for assessment.">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="#">Skhumbuzo Techs</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register">Register</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1>Skhumbuzo Techs — Future of Software</h1>
+      <p>Join industry leaders, hands-on workshops and live demos. Fast, modern, and focused on what matters — results.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#register">Register Now</a>
+        <a class="btn ghost" href="#schedule">View Schedule</a>
+      </div>
+      <ul class="key-points">
+        <li>Tech talks & workshops</li>
+        <li>Networking & mentorship</li>
+        <li>Hands-on coding labs</li>
+      </ul>
+    </div>
+    <div class="hero-card">
+      <div class="card-inner">
+        <h3>Event: Launch Day</h3>
+        <p><strong>Date:</strong> Friday, 14 Nov 2025</p>
+        <p><strong>Location:</strong> Virtual (Live stream + In-person hubs)</p>
+        <p><strong>Price:</strong> From R600 (early bird)</p>
+        <a class="btn primary" href="#register">Get Ticket</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features container" id="about">
+  <h2>What to Expect</h2>
+  <div class="features-grid">
+    <div class="feature">
+      <h4>Hands-on Workshops</h4>
+      <p>Practical sessions with modern stacks: React, Node, cloud deploys and more.</p>
+    </div>
+    <div class="feature">
+      <h4>Expert Speakers</h4>
+      <p>Industry leaders share real-world experience and growth tactics.</p>
+    </div>
+    <div class="feature">
+      <h4>Networking</h4>
+      <p>Meet peers, mentors and potential collaborators.</p>
+    </div>
+  </div>
+</section>
+
+<section class="schedule container" id="schedule">
+  <h2>Sample Schedule</h2>
+  <ol class="schedule-list">
+    <li><strong>09:00</strong> — Opening & Keynote</li>
+    <li><strong>10:30</strong> — Workshop: Modern Frontend</li>
+    <li><strong>13:00</strong> — Panel: Scaling Teams</li>
+    <li><strong>15:00</strong> — Hands-on Labs</li>
+  </ol>
+</section>
+
+<section class="register container" id="register">
+  <h2>Register / Pay</h2>
+  <p>Fill the form and click <em>Pay</em>. This demo includes a sample PayFast form. For production, follow PayFast integration docs and server-side validation.</p>
+
+  <form id="registrationForm" class="form">
+    <label>Full name
+      <input type="text" id="fullname" name="fullname" required>
+    </label>
+    <label>Email
+      <input type="email" id="email" name="email" required>
+    </label>
+    <label>Ticket type
+      <select id="ticket" name="ticket">
+        <option value="early">Early Bird — R600</option>
+        <option value="standard">Standard — R900</option>
+      </select>
+    </label>
+
+    <!-- PAYFAST sample form placeholder -->
+    <div class="payfast-box">
+      <h4>PayFast (Demo)</h4>
+      <p>This is a placeholder demo form. In production you must implement server-side signature and validation. See README for details.</p>
+      <button id="payBtn" class="btn primary" type="button">Pay (Demo)</button>
+    </div>
+
+    <p class="note">After demo payment you will see a local confirmation. For real payments, integrate PayFast/PayU with server-side token signing.</p>
+  </form>
+
+  <div id="paymentResult" class="payment-result" aria-live="polite"></div>
+</section>
+
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div>
+      <h3>Skhumbuzo Techs</h3>
+      <p>Built by Skhumbuzo Miya — Portfolio-ready event demo.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:miyaskhu1@gmail.com">hello@skhumbuzotechs.example</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Chat widget (simple local demo) -->
+<button id="chatToggle" class="chat-toggle" aria-label="Open chat">Chat</button>
+<div id="chatWidget" class="chat-widget" aria-hidden="true">
+  <div class="chat-header">Live Chat <button id="chatClose">✕</button></div>
+  <div id="chatMessages" class="chat-messages"></div>
+  <form id="chatForm" class="chat-form">
+    <input id="chatInput" placeholder="Ask a question..." autocomplete="off">
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
